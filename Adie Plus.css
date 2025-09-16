@@ -1,4 +1,4 @@
- * {
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -9,7 +9,6 @@
   background-color: #fff;
   padding: 15px 40px;
 }
-
 
 .logo img {
   width: 50px;
@@ -46,7 +45,7 @@ body {
 /* Hero Section */
 .hero {
   position: relative;
-  background: url('images/bg-img.jpg') center/cover no-repeat;
+  background: url("images/bg-img.jpg") center/cover no-repeat;
   color: white;
   padding: 100px 20px;
   border-radius: 20px;
@@ -61,7 +60,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.4); 
+  background: rgba(0, 0, 0, 0.4);
   border-radius: 20px;
 }
 
@@ -98,7 +97,6 @@ body {
   padding: 12px 20px;
   font-size: 16px;
   border-radius: 30px;
-
 }
 
 .btn-primary:hover {
@@ -120,7 +118,7 @@ body {
 .qr-box img {
   width: 60px;
   height: 70px;
-  margin-top:0px;
+  margin-top: 0px;
 }
 
 @media (max-width: 768px) {
@@ -132,13 +130,12 @@ body {
 }
 /* end of hero section */
 
-.custom-bg{
-  background-color: #F3F6F8;
+.custom-bg {
+  background-color: #f3f6f8;
   border-radius: 25px;
   padding: 43px;
   padding-bottom: 27px;
 }
-
 
 .btn-primary1 {
   background: #2962ff;
@@ -146,7 +143,6 @@ body {
   font-size: 16px;
   border-radius: 30px;
   color: white;
-
 }
 
 .btn-primary1:hover {
@@ -154,42 +150,41 @@ body {
   color: white;
 }
 
-.custom-width{
+.custom-width {
   width: 210px;
   background-color: white;
   border-radius: 20px;
 }
 
-.fs1{
+.fs1 {
   font-size: 0.8rem;
 }
-.fs2{
+.fs2 {
   font-size: 0.9rem;
 }
 /* end of Adei History section */
 
-.custom-bg1{
-  background-color: #F3F6F8;
+.custom-bg1 {
+  background-color: #f3f6f8;
   border-radius: 20px;
 }
-.border1{
+.border1 {
   border: none;
   border-radius: 15px;
 }
 
 /* end of Our Services section */
 
-.fs3{
+.fs3 {
   font-size: 2.6rem;
 }
 
-.list-style{
+.list-style {
   list-style: none;
 }
 /* end of View patient section */
 
 /* end of Doctors section */
-
 
 .gallery-img {
   border-radius: 10px;
@@ -199,7 +194,7 @@ body {
   position: absolute;
   top: 10px;
   left: 10px;
-  background: rgba(255, 255, 255, 0.7);
+  background: none;
   padding: 5px 10px;
   border-radius: 5px;
   font-size: 12px;
@@ -207,30 +202,30 @@ body {
 }
 /* end of Gallery */
 
-.custom-rounded{
+.custom-rounded {
   border-radius: 20px;
 }
-.custom-width1{
+.custom-width1 {
   width: 270px;
   background-color: white;
   border-radius: 20px;
 }
 
-.padding1{
+.padding1 {
   padding-left: 130px;
   padding-right: 60px;
   padding-bottom: 40px;
 }
 /* end of Happy Clients  */
 
-.padding{
+.padding {
   padding-left: 80px;
   padding-right: 60px;
 }
 /* end of Health Guidance */
 
-.btn-bg{
-  background-color: #853EB4;
+.btn-bg {
+  background-color: #853eb4;
   border-radius: 30px;
   border: none;
 }
